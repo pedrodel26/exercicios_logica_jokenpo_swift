@@ -1,0 +1,33 @@
+import UIKit
+
+var jogadaA = Int.random(in: 0...2)
+var jogadaB = Int.random(in: 0...2)
+
+switch jogadaA {
+case 0:
+    print("JOGADA A - PEDRA")
+case 1:
+    print("JOGADA A - PAPEL")
+case 2:
+    print("JOGADA A - TESOURA")
+default: break
+}
+
+switch jogadaB {
+case 0:
+    print("JOGADA B - PEDRA")
+case 1:
+    print("JOGADA B - PAPEL")
+case 2:
+    print("JOGADA B - TESOURA")
+default: break
+}
+
+if (jogadaA == jogadaB) {
+    print("EMPATE")
+} else if
+    (jogadaA == 0) && (jogadaB == 1) || (jogadaA == 1) && (jogadaB == 2) || (jogadaA == 2) && (jogadaB == 0){
+    print("JOGADOR B GANHOU!!")
+} else {
+    print("JOGADOR A GANHOU!")
+}
